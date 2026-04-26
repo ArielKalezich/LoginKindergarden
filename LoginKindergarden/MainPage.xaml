@@ -1,0 +1,58 @@
+﻿
+    <ContentPage
+    x:Class="LoginKindergarden.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <Grid RowSpacing="5" RowDefinitions="2*,*,*,*,*,*">
+
+        <Label Text="כניסה לגן" Grid.Row="0" BackgroundColor="Purple" TextColor="White" HorizontalOptions="Fill" 
+HorizontalTextAlignment="Center">
+
+        </Label>
+        <Label Text="שם משתמש" Grid.Row="1" BackgroundColor="DarkSlateBlue" 
+               TextColor="White" 
+               HorizontalOptions="Fill" 
+               HorizontalTextAlignment="Center"> 
+        </Label>
+        <Border Grid.Row="2" 
+                Stroke="LightBlue" 
+                StrokeShape="RoundRectangle 10" 
+                BackgroundColor="Black"
+                >
+            <Entry 
+                Grid.Row="2" 
+    x:Name="UsernameEntry"
+    IsPassword="False"
+    Placeholder="הזן שם משתמש/אימייל"
+               HorizontalTextAlignment="Center"
+                TextColor="White" 
+    />
+        </Border>
+        <Label Text="סיסמה" Grid.Row="3" Grid.Column="1" BackgroundColor="DarkSlateBlue" 
+               TextColor="White" 
+               HorizontalOptions="Fill" 
+               HorizontalTextAlignment="Center">
+          
+        </Label>
+        <Border Grid.Row="4" 
+        Stroke="LightBlue" 
+        StrokeShape="RoundRectangle 10" 
+        BackgroundColor="Black"
+        >
+            <Entry 
+            Grid.Row="4"
+x:Name="PasswordEntry"
+IsPassword="False"
+Placeholder="הזן סיסמה"
+        TextColor="White" 
+        HorizontalTextAlignment="Center"
+/>
+        </Border>
+        <Button Text="התחברות" Grid.Row="5" Grid.Column="1" Clicked="OnLoginClicked">
+        </Button>
+
+      
+    </Grid>
+    </ContentPage>
+
